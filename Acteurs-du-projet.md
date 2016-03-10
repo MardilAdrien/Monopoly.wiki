@@ -8,8 +8,8 @@ Responsable du projet :
 
 Développeurs:
 
-* Maxime BRECHETEAU : Lien interface et JavaScript / Maintien de GitHub
+* Maxime BRECHETEAU : 
 
-* Maxime CHAUSSY : Lien interface et JavaScript / Maintien de GitHub
+* Maxime CHAUSSY : 
 
-* Adrien MARDIL : Création des interfaces / Maintien de GitHub
+* Adrien MARDIL : 
