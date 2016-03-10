@@ -1,3 +1,3 @@
 # Plan
 
-* Introduction
+* [Introduction](https://github.com/MardilAdrien/Monopoly/wiki/Introduction)
