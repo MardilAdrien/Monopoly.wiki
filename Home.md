@@ -1,4 +1,6 @@
-# Plan
+![Monopoly](https://github.com/MardilAdrien/Monopoly/blob/master/Monopoly/images/monopoly.png)
+
+# PLAN
 
 * [Introduction](https://github.com/MardilAdrien/Monopoly/wiki/Introduction)
 * [Acteurs du Projet](https://github.com/MardilAdrien/Monopoly/wiki/Acteurs-du-projet)
