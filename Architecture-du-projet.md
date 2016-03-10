@@ -9,8 +9,6 @@ Concernant cette architecture, le projet est divisé en plusieurs dossiers afin 
 * |-_dossier_-|webapps
 * index.html
 * carte_monopoly.json
-
-
 * **images**: 
 Ce dossier contient toutes les images utilisées dans l'interface.
 * **scripts**: 
