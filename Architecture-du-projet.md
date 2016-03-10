@@ -10,13 +10,13 @@ Concernant cette architecture, le projet est divisé en plusieurs dossiers afin 
 * index.html
 * carte_monopoly.json
 
-**images**: 
+images: 
 Ce dossier contient toutes les images utilisées dans l'interface.
-**scripts**: 
+scripts: 
 A partir de ce dossier, toutes les fonctionnalités de l'interface sont générées grâce à du code javascript (gestion des affichages des pages selon les actions).
-**storage**: 
+storage: 
 Données des cartes.
-**styles**: 
+styles: 
 Dans ce dossier se trouve tous les fichers de style CSS.
-**webapps**: 
+webapps: 
 Permet la mise en oeuvre d'une application FireFox OS.
