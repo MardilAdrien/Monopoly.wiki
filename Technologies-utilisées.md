@@ -11,3 +11,6 @@ Modal Boostrap permet de modifier l'interface des Pop-up à l'aide de classes CS
 
 **# 3. JavaScript**
 Ce Langage permet de faire la liaison entre l'interface et les données notamment sur la gestion des cartes et cases. Ce langage permet de mettre en place différentes fonction que l'on intègre ensuite dans le jeu.
+
+**# 4. JSON**
+Le JSON est un type fichier de données, il permet de répertorié toutes les données nécessaires à l'application.
