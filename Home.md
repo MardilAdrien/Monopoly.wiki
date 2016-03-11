@@ -5,3 +5,4 @@
 * [Acteurs du Projet](https://github.com/MardilAdrien/Monopoly/wiki/Acteurs-du-projet)
 * [Installation](https://github.com/MardilAdrien/Monopoly/wiki/Installation)
 * [Technologies utilisées](https://github.com/MardilAdrien/Monopoly/wiki/Technologies-utilis%C3%A9es)
+* [Architecture du projet](https://github.com/MardilAdrien/Monopoly/wiki/Architecture-du-projet)
