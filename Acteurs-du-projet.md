@@ -8,8 +8,8 @@ Responsable du projet :
 
 Développeurs:
 
-* Maxime BRECHETEAU : 
+* Maxime BRECHETEAU 
 
-* Maxime CHAUSSY : 
+* Maxime CHAUSSY 
 
-* Adrien MARDIL : 
+* Adrien MARDIL 
