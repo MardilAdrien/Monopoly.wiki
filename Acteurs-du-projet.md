@@ -4,7 +4,7 @@ Les différents acteurs du projet sont :
 
 Responsable du projet :
 
-* Didier Courtaud
+* Didier COURTAUD
 
 Développeurs:
 
