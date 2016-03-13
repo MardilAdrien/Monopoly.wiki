@@ -1,5 +1,3 @@
-# Installation
-
 ### Installation sur poste
 
 Pour installer notre projet sur votre machine veuillez suivre ces différentes étapes :
