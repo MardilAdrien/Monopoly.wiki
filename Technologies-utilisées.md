@@ -1,5 +1,3 @@
-# Technologies utilisées
-
 Technologies que nous avons utilisées :
 
 **# 1. HTML-CSS**
