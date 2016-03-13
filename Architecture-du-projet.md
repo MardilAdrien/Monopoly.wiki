@@ -1,5 +1,3 @@
-# Architecture du projet
-
 Concernant cette architecture, le projet est divisé en plusieurs dossiers afin de mieux se retrouver:
 
 * |-_dossier_-|images
