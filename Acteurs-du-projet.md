@@ -1,5 +1,3 @@
-# Acteurs du projet
-
 Les différents acteurs du projet sont :
 
 Responsable du projet :
