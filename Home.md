@@ -5,6 +5,6 @@
 * [Installation](https://github.com/MardilAdrien/Monopoly/wiki/Installation)
 * [Technologies utilisées](https://github.com/MardilAdrien/Monopoly/wiki/Technologies-utilis%C3%A9es)
 * [Architecture du projet](https://github.com/MardilAdrien/Monopoly/wiki/Architecture-du-projet)
-* [L'existant](https://github.com/MardilAdrien/Monopoly/wiki/L'existant)
+* [Travaux réalisés](https://github.com/MardilAdrien/Monopoly/wiki/L'existant)
 
 ![Monopoly](https://github.com/MardilAdrien/Monopoly/blob/master/Monopoly/images/monopoly.png)
