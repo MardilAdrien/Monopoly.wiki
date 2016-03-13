@@ -1,5 +1,3 @@
-# Introduction
-
 Dans le cadre du projet DLL, un jeu "vintage" qui est le Monopoly nous a été proposé.
 
 En effet, le projet DLL propose de faire une nouvelle application sous FireFox OS.
